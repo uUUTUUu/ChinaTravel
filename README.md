@@ -65,6 +65,18 @@ python -m unittest discover -s tests -v
 - 复赛：89.73 分，排名第一
 - 总决赛：80.64 分，排名第一
 
+### 复赛榜单
+
+![复赛排行榜，代码指南针排名第一](images/aic-2025-semifinal-leaderboard-redacted.png)
+
+### 总决赛榜单
+
+![总决赛排行榜，代码指南针排名第一](images/aic-2025-final-leaderboard-redacted.png)
+
+### 总决赛一等奖拟获奖公示
+
+![总决赛一等奖拟获奖名次，参赛编号和队员姓名已打码](images/aic-2025-award-notice-redacted-v2.png)
+
 ## 参考资料
 
 ChinaTravel: *An Open-Ended Benchmark for Language Agents in Chinese Travel Planning*
