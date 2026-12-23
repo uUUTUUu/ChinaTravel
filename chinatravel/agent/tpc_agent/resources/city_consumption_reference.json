@@ -1,0 +1,222 @@
+{
+  "beijing": {
+    "attraction": {
+      "min": 10,
+      "avg": 86,
+      "max": 1208,
+      "median": 48,
+      "free_count": 224,
+      "total_count": 335
+    },
+    "restaurant": {
+      "min": 7,
+      "avg": 309,
+      "max": 3178,
+      "median": 186
+    },
+    "hotel": {
+      "min": 269,
+      "avg": 797,
+      "max": 5933,
+      "median": 637
+    }
+  },
+  "chengdu": {
+    "attraction": {
+      "min": 8,
+      "avg": 117,
+      "max": 1980,
+      "median": 59,
+      "free_count": 238,
+      "total_count": 333
+    },
+    "restaurant": {
+      "min": 5,
+      "avg": 183,
+      "max": 2161,
+      "median": 112
+    },
+    "hotel": {
+      "min": 158,
+      "avg": 450,
+      "max": 2895,
+      "median": 388
+    }
+  },
+  "chongqing": {
+    "attraction": {
+      "min": 15,
+      "avg": 103,
+      "max": 1880,
+      "median": 76,
+      "free_count": 238,
+      "total_count": 347
+    },
+    "restaurant": {
+      "min": 7,
+      "avg": 121,
+      "max": 1362,
+      "median": 87
+    },
+    "hotel": {
+      "min": 31,
+      "avg": 346,
+      "max": 3990,
+      "median": 295
+    }
+  },
+  "guangzhou": {
+    "attraction": {
+      "min": 5,
+      "avg": 84,
+      "max": 499,
+      "median": 54,
+      "free_count": 267,
+      "total_count": 339
+    },
+    "restaurant": {
+      "min": 11,
+      "avg": 235,
+      "max": 3180,
+      "median": 124
+    },
+    "hotel": {
+      "min": 168,
+      "avg": 529,
+      "max": 2088,
+      "median": 441
+    }
+  },
+  "hangzhou": {
+    "attraction": {
+      "min": 8,
+      "avg": 108,
+      "max": 650,
+      "median": 78,
+      "free_count": 241,
+      "total_count": 377
+    },
+    "restaurant": {
+      "min": 8,
+      "avg": 212,
+      "max": 2356,
+      "median": 127
+    },
+    "hotel": {
+      "min": 149,
+      "avg": 574,
+      "max": 5800,
+      "median": 464
+    }
+  },
+  "nanjing": {
+    "attraction": {
+      "min": 4,
+      "avg": 48,
+      "max": 210,
+      "median": 36,
+      "free_count": 233,
+      "total_count": 323
+    },
+    "restaurant": {
+      "min": 6,
+      "avg": 158,
+      "max": 3066,
+      "median": 107
+    },
+    "hotel": {
+      "min": 76,
+      "avg": 443,
+      "max": 2391,
+      "median": 405
+    }
+  },
+  "shanghai": {
+    "attraction": {
+      "min": 10,
+      "avg": 100,
+      "max": 468,
+      "median": 75,
+      "free_count": 246,
+      "total_count": 360
+    },
+    "restaurant": {
+      "min": 16,
+      "avg": 416,
+      "max": 6131,
+      "median": 280
+    },
+    "hotel": {
+      "min": 303,
+      "avg": 834,
+      "max": 6900,
+      "median": 618
+    }
+  },
+  "shenzhen": {
+    "attraction": {
+      "min": 15,
+      "avg": 309,
+      "max": 3980,
+      "median": 78,
+      "free_count": 264,
+      "total_count": 306
+    },
+    "restaurant": {
+      "min": 16,
+      "avg": 267,
+      "max": 2480,
+      "median": 143
+    },
+    "hotel": {
+      "min": 231,
+      "avg": 647,
+      "max": 25769,
+      "median": 518
+    }
+  },
+  "suzhou": {
+    "attraction": {
+      "min": 9,
+      "avg": 73,
+      "max": 1580,
+      "median": 45,
+      "free_count": 250,
+      "total_count": 359
+    },
+    "restaurant": {
+      "min": 9,
+      "avg": 143,
+      "max": 1775,
+      "median": 103
+    },
+    "hotel": {
+      "min": 206,
+      "avg": 622,
+      "max": 6980,
+      "median": 498
+    }
+  },
+  "wuhan": {
+    "attraction": {
+      "min": 9,
+      "avg": 73,
+      "max": 275,
+      "median": 60,
+      "free_count": 264,
+      "total_count": 334
+    },
+    "restaurant": {
+      "min": 5,
+      "avg": 113,
+      "max": 1415,
+      "median": 83
+    },
+    "hotel": {
+      "min": 37,
+      "avg": 347,
+      "max": 2988,
+      "median": 318
+    }
+  }
+}
